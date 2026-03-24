@@ -4,8 +4,6 @@ This project is a simple real-time face recognition system built using Python an
 
 ## About the Project
 
-During my first year, I started learning programming through languages like Python and C. I wanted to build something practical instead of just focusing on theory, and that’s how I ended up working on this project.
-
 The goal was to create a system that can:
 - Detect faces using a webcam
 - Recognize known faces based on trained data
